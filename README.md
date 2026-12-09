@@ -36,7 +36,7 @@
 ### 1. 下载并运行
 
 ```bash
-curl -fsSLo vps-init-tune.sh [https://raw.githubusercontent.com/Ravexium/vps-init-tune/main/vps-init-tune.sh](https://raw.githubusercontent.com/Ravexium/vps-init-tune/main/vps-init-tune.sh)
+curl -fsSLo vps-init-tune.sh https://raw.githubusercontent.com/Ravexium/vps-init-tune/main/vps-init-tune.sh
 chmod +x vps-init-tune.sh
 sudo ./vps-init-tune.sh
 ```
