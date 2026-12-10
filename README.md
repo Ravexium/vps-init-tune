@@ -51,7 +51,7 @@ sudo ./vps-init-tune.sh
 bash -n vps-init-tune.sh && grep -n $'\r' vps-init-tune.sh
 ```
 
-### 3. 重启生效与一键验收
+### 3. 重启生效与关键项验收
 
 脚本运行完成后，**直接执行 `reboot` 重启一次服务器**；待重启完成并重新登录 SSH 后，运行以下精简命令一次性完成关键项目验收（若在线业务不便整机重启，请参见下方**注意事项第 4 条**）：
 
@@ -59,7 +59,7 @@ bash -n vps-init-tune.sh && grep -n $'\r' vps-init-tune.sh
 swapon --show && sysctl net.ipv4.tcp_congestion_control net.core.default_qdisc net.ipv4.ip_local_port_range net.core.rmem_max && ulimit -Sn
 ```
 
-* **验收标准**：输出中 `/swapfile` 已挂载、拥塞控制与队列为 `bbr` / `fq`、端口区间为 `10240 60999`、`ulimit -Sn` 为 `51200`，即表明全部调优与开机持久化均已生效（未被系统镜像覆盖），且所有开机自启的后台服务均已自动继承新的句柄上限。
+* **验收标准**：输出中 `/swapfile` 已挂载、拥塞控制与队列为 `bbr` / `fq`、端口区间为 `10240 60999`、`ulimit -Sn` 为 `51200`，即表明调优与开机持久化均已生效（未被系统镜像覆盖），且所有开机自启的后台服务均已自动继承新的句柄上限。
 
 ---
 
