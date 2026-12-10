@@ -53,7 +53,7 @@ bash -n vps-init-tune.sh && grep -n $'\r' vps-init-tune.sh
 
 ### 3. 重启生效与一键验收
 
-脚本运行完成后，**直接执行 `reboot` 重启一次服务器**；待重启完成并重新登录 SSH 后，运行以下精简命令一次性完成验收（若在线业务不便整机重启，请参见下方**注意事项第 4 条**）：
+脚本运行完成后，**直接执行 `reboot` 重启一次服务器**；待重启完成并重新登录 SSH 后，运行以下精简命令一次性完成关键项目验收（若在线业务不便整机重启，请参见下方**注意事项第 4 条**）：
 
 ```bash
 swapon --show && sysctl net.ipv4.tcp_congestion_control net.core.default_qdisc net.ipv4.ip_local_port_range net.core.rmem_max && ulimit -Sn
